@@ -1,0 +1,16 @@
+# Datos y documentos internos de la empresa (no se publican)
+*.xlsx
+*.xls
+*.csv
+SSM_Especificacion_*.docx
+SSM_Descripcion_*.docx
+
+# Renders de comprobación del manual
+manual/m*.png
+manual/img/*.html
+
+# Varios
+node_modules/
+*.pdf
+.claude/
+.env
